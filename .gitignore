@@ -1,0 +1,27 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter & notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated practice & project outputs
+practice_output/
+output/
+
+# Secrets, logs, editor & OS files
+.env
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large ML weights & datasets
+*.pt
+*.pth
+*.ckpt
+*.safetensors

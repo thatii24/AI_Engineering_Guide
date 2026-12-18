@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "date": "2026-12-01",
+    "phase": "Phase 1",
+    "minutes": 90,
+    "note": "Set up Python and VS Code"
+  },
+  {
+    "id": 2,
+    "date": "2026-12-02",
+    "phase": "Phase 1",
+    "minutes": 60,
+    "note": "Variables, lists and dicts"
+  },
+  {
+    "id": 3,
+    "date": "2026-12-04",
+    "phase": "Phase 1",
+    "minutes": 75,
+    "note": "Functions and classes"
+  },
+  {
+    "id": 4,
+    "date": "2026-12-06",
+    "phase": "Phase 1",
+    "minutes": 50,
+    "note": "Git commits and branches"
+  },
+  {
+    "id": 5,
+    "date": "2026-12-08",
+    "phase": "Phase 1",
+    "minutes": 80,
+    "note": "NumPy arrays"
+  },
+  {
+    "id": 6,
+    "date": "2026-12-10",
+    "phase": "Phase 1",
+    "minutes": 70,
+    "note": "pandas filtering"
+  },
+  {
+    "id": 7,
+    "date": "2026-12-12",
+    "phase": "Phase 1",
+    "minutes": 65,
+    "note": "Vectors and probability"
+  }
+]

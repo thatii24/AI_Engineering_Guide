@@ -1,0 +1,125 @@
+student_id,date,topic,hours,quiz_score,device,city
+6,2026-11-27,numpy,2.3,69,Laptop,Negombo
+1,2026-12-03,pandas,2.3,82,Laptop,Kandy
+11,2026-12-04,numpy,1.6,65,Phone,Galle
+4,2026-11-25,Git,1.3,53,Phone,Jaffna
+8,2026-11-03,Math,2.2,69,Desktop,Kandy
+4,2026-11-05,command line,3.7,95,Phone,Kandy
+6,2026-12-03,Command Line,2.5,77,Phone,Kandy
+10,2026-11-29,GIT ,2.6,73,Laptop,Galle
+12,2026-12-07,Math,2.9,89,Laptop,Colombo
+6,2026-12-02,numpy,1.6,59,Desktop,Galle
+9,2026-11-25,Command line,3.6,85,Desktop,Galle
+3,2026-12-07,math,0.6,54,Desktop,Kandy
+9,2026-11-29,Numpy,2.6,,Laptop,Galle
+9,2026-12-07, pandas,3.2,77,Desktop,Negombo
+7,2026-11-14,git,2.3,71,Laptop,Colombo
+8,2026-11-27,Git,1.6,71,Phone,Galle
+4,2026-11-24,Pandas,1.3,54,Desktop,Negombo
+12,2026-11-19,pandas,3.3,75,Laptop,Kandy
+9,2026-11-11,Math ,3.0,82,Laptop,Kandy
+14,2026-12-02,GIT ,1.8,54,Phone,Galle
+6,2026-11-09, pandas,3.7,80,Phone,Kandy
+11,2026-12-12, pandas,1.7,57,Phone,Negombo
+11,2026-11-16,python basics,2.7,69,Phone,Jaffna
+13,2026-11-27,Math ,3.6,90,Desktop,Jaffna
+2,2026-11-13, pandas,1.1,54,Phone,Colombo
+9,2026-11-19,Command Line,2.5,71,Phone,Kandy
+10,2026-11-19, PYTHON BASICS ,3.1,76,Laptop,Colombo
+9,2026-11-08,math,3.4,87,Desktop,Colombo
+7,2026-11-28, pandas,,65,Laptop,Kandy
+14,2026-11-26,Command Line,2.5,,Phone,Kandy
+15,2026-11-14, pandas, 1.8 ,73,Desktop,Kandy
+14,2026-11-04,pandas,1.7,72,Phone,Colombo
+6,2026-11-14,GIT ,,77,Phone,Colombo
+5,2026-11-20, PYTHON BASICS ,3.1,70,Phone,Galle
+3,2026-12-04,NumPy,1.0,66,Desktop,Colombo
+12,2026-11-25, pandas,2.1,60,Laptop,Galle
+3,2026-12-08,command line,3.0,76,Laptop,Galle
+8,2026-11-03,Command line,2.9,81,Phone,Negombo
+9,2026-12-10,pandas,,76,Laptop,Jaffna
+10,2026-12-11,NumPy,1.6,52,Desktop,Galle
+4,2026-11-23,pandas,1.7,48,Desktop,Kandy
+5,2026-12-09, PYTHON BASICS ,2.0,65,Phone,Jaffna
+13,2026-11-04,command line,2.5,85,Desktop,Kandy
+13,2026-11-23,Math ,2.3,86,Laptop,Galle
+7,2026-12-10,python basics,2.2,57,Desktop,Kandy
+4,2026-11-13,math,3.6,91,Desktop,Jaffna
+6,2026-12-07,Git,3.8,68,Phone,Negombo
+6,2026-11-18, pandas,0.9,59,Desktop,Colombo
+8,2026-12-04,Math ,0.8,47,Phone,Galle
+5,2026-11-18,numpy,0.7,40,Laptop,Colombo
+14,2026-12-06,Math,2.8,83,Phone,Negombo
+5,2026-11-16,Pandas,0.7,47,Phone,Galle
+14,2026-11-25,numpy,0.6,52,Desktop,Kandy
+5,2026-11-23,pandas,1.6,72,Phone,Colombo
+14,2026-11-24,Math,2.9,84,Phone,Jaffna
+11,2026-11-20,Command Line,3.3,70,Desktop,Jaffna
+5,2026-12-02,pandas,3.7,86,Phone,Galle
+4,2026-11-13,math,3.6,91,Desktop,Jaffna
+8,2026-11-08,git,,57,Laptop,Jaffna
+2,2026-11-09,Git,0.6,61,Phone,Negombo
+9,2026-11-06,numpy,1.5,49,Desktop,Kandy
+8,2026-11-07,python basics,0.8,43,Laptop,Colombo
+3,2026-11-22,math,2.9,74,Phone,Jaffna
+10,2026-11-29,Math ,3.3,86,Desktop,Jaffna
+13,2026-11-03,command line,1.1,58,Laptop,Galle
+10,2026-11-10,pandas,2.3,74,Phone,Negombo
+6,2026-11-21,Git,3.8,84,Phone,Jaffna
+9,2026-11-21, pandas,2.8,83,Phone,Negombo
+10,2026-12-07,NumPy, 2.5 ,70,Laptop,Galle
+8,2026-12-07,NumPy,2.8,71,Desktop,Negombo
+9,2026-11-26, PYTHON BASICS ,0.8,,Phone,Galle
+7,2026-11-03,Python basics,0.7,47,Phone,Jaffna
+11,2026-11-09,numpy,1.3,70,Desktop,Negombo
+1,2026-11-11,Git,1.6,58,Laptop,Colombo
+12,2026-11-08,NumPy, 1.0 ,46,Phone,Kandy
+1,2026-11-03,Python basics,1.9,70,Phone,Colombo
+2,2026-12-06,Math,2.9,63,Laptop,Kandy
+2,2026-12-11,python basics,1.7,57,Laptop,Kandy
+4,2026-11-11,git,2.7,73,Laptop,Galle
+13,2026-11-28,GIT ,2.9,69,Phone,Jaffna
+13,2026-11-16,NumPy,1.4,64,Desktop,Jaffna
+1,2026-12-13,Numpy,2.5,70,Desktop,Jaffna
+11,2026-11-07,Command line,2.0,81,Phone,Kandy
+12,2026-12-06,math, 2.7 ,75,Desktop,Jaffna
+1,2026-12-04, pandas,3.5,79,Phone,Galle
+3,2026-11-20,numpy,2.1,82,Laptop,Galle
+8,2026-12-02,GIT ,3.5,87,Phone,Galle
+4,2026-11-29,Command line,2.0,87,Phone,Kandy
+5,2026-11-18,numpy,0.7,40,Laptop,Colombo
+2,2026-11-08,math,0.6,48,Phone,Negombo
+1,2026-11-18, PYTHON BASICS ,1.7,67,Laptop,Kandy
+9,2026-12-05, pandas,2.1,68,Desktop,Colombo
+6,2026-12-03,pandas,2.0,59,Desktop,Negombo
+6,2026-11-22,Command line,1.6,73,Desktop,Jaffna
+9,2026-11-26,Pandas,3.5,90,Laptop,Galle
+2,2026-11-08,NumPy,2.3,53,Phone,Negombo
+15,2026-12-06,Math, 3.9 ,83,Desktop,Jaffna
+14,2026-12-05,Numpy,1.7,55,Desktop,Colombo
+11,2026-12-05,math,3.9,89,Desktop,Kandy
+5,2026-11-29,Command Line,2.2,,Phone,Colombo
+4,2026-12-06,Python Basics,0.6,41,Desktop,Galle
+14,2026-11-07,math,3.0,81,Desktop,Negombo
+1,2026-11-07,command line,2.8,75,Desktop,Galle
+14,2026-11-07,NumPy,2.9,64,Laptop,Jaffna
+15,2026-12-11,command line,0.9,51,Desktop,Kandy
+14,2026-11-30, PYTHON BASICS ,1.6,,Laptop,Negombo
+10,2026-11-06,GIT ,,81,Desktop,Colombo
+9,2026-11-07,git,3.5,68,Phone,Jaffna
+12,2026-11-09,Python basics,1.1,49,Laptop,Kandy
+9,2026-12-03,math,1.7,77,Desktop,Kandy
+14,2026-11-08,numpy,1.6,61,Phone,Negombo
+4,2026-12-11,Math, 1.0 ,,Laptop,Colombo
+9,2026-11-10,GIT ,2.2,47,Phone,Negombo
+9,2026-11-25,Command line,3.6,85,Desktop,Galle
+9,2026-12-01,git,3.9,72,Phone,Negombo
+8,2026-11-03,Command Line,1.9,68,Phone,Galle
+15,2026-11-23, PYTHON BASICS ,1.5,55,Phone,Colombo
+11,2026-11-18,numpy,1.2,62,Desktop,Jaffna
+7,2026-11-10,git,1.0,55,Desktop,Galle
+4,2026-11-15,git,2.0,67,Phone,Jaffna
+1,2026-12-03,pandas,2.3,82,Laptop,Kandy
+12,2026-11-16,Numpy,3.8,85,Desktop,Galle
+3,2026-11-12,NumPy,3.9,,Phone,Colombo
+14,2026-12-13,git,1.3,74,Desktop,Negombo
